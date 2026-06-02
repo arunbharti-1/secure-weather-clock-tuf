@@ -1,0 +1,14 @@
+{
+    "signed": {
+        "_type": "targets",
+        "version": 1,
+        "targets": {
+            "weather-clock-v1.0.zip": {
+                "length": 65294,
+                "hashes": {
+                    "sha256": "bd78b9c7f0f9280a45bced5c7f400d8185fb615aeaccc69fccdc038632c2e1eb"
+                }
+            }
+        }
+    }
+}

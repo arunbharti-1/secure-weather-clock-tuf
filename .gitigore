@@ -1,0 +1,7 @@
+node_modules/
+
+tuf-server/tuf-env/
+
+*.pyc
+
+__pycache__/

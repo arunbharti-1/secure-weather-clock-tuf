@@ -1,0 +1,11 @@
+{
+    "signed": {
+        "_type": "snapshot",
+        "version": 1,
+        "meta": {
+            "targets.json": {
+                "version": 1
+            }
+        }
+    }
+}

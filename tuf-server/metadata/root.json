@@ -1,0 +1,12 @@
+{
+    "signed": {
+        "_type": "root",
+        "version": 1,
+        "roles": [
+            "root",
+            "targets",
+            "snapshot",
+            "timestamp"
+        ]
+    }
+}

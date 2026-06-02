@@ -1,0 +1,10 @@
+{
+    "signed": {
+        "_type": "timestamp",
+        "version": 1,
+        "expires": "Tue Jun  2 14:57:31 2026",
+        "snapshot.json": {
+            "version": 1
+        }
+    }
+}
